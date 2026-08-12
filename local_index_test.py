@@ -1,7 +1,6 @@
 import os
 from graph_vector_store import KnowledgeSystem
 
-# Update these paths if your files are in a different location
 file1 = r"C:\Users\ashis\Downloads\hetionet-v1.0-metagraph.json"
 file2 = r"C:\Users\ashis\Downloads\summary-PMCOpenA.txt"
 
