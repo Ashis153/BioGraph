@@ -21,3 +21,39 @@ An enterprise-grade, multi-agent Retrieval-Augmented Generation (RAG) platform d
 ---
 
 ## 🏗️ System Architecture & Workflow
++------------------------+
+                                  |    User Query (UI)     |
+                                  +-----------+------------+
+                                              |
+                                              v
+                                 +--------------------------+
+                                 |     Scientific Agent     |
+                                 | (Entity Extraction & RAG)|
+                                 +------------+-------------+
+                                              |
+                           +------------------+------------------+
+                           |                                     |
+                           v                                     v
+                  +-----------------+                   +-----------------+
+                  | Neo4j Graph DB  |                   | Local Vector    |
+                  | (2-Hop Triples) |                   | Store Search    |
+                  +--------+--------+                   +--------+--------+
+                           |                                     |
+                           +------------------+------------------+
+                                              |
+                                              v
+                                 +--------------------------+
+                                 |  Self-Reflection Critic  |
+                                 | (Verifies Context Quality|
+                                 +------------+-------------+
+                                              |
+                                              v
+                                 +--------------------------+
+                                 |     Synthesis Agent      |
+                                 |    (Groq / Llama 3.3)    |
+                                 +------------+-------------+
+                                              |
+                                              v
+                                  +------------------------+
+                                  | Final Answer & Sources |
+                                  +------------------------+
