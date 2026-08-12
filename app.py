@@ -113,7 +113,7 @@ def main() -> None:
                     else:
                         st.info("No matching vector chunks found.")
 
-            # Save assistant response to session state
+            # Saving assistant response to session state
             st.session_state.messages.append({"role": "assistant", "content": final_answer})
 
 
